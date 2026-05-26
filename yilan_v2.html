@@ -1,0 +1,218 @@
+
+<style>
+  .wrap { padding: 1rem 0; font-size: 15px; }
+  .day-hd { background: var(--color-background-secondary); border-left: 3px solid #1D9E75; border-radius: 0 var(--border-radius-md) var(--border-radius-md) 0; padding: 10px 16px; margin: 1.5rem 0 1rem; }
+  .day-hd h2 { margin: 0; font-size: 17px; font-weight: 500; color: var(--color-text-primary); }
+  .day-hd p { margin: 3px 0 0; font-size: 13px; color: var(--color-text-secondary); }
+  .tl { position: relative; padding-left: 28px; }
+  .tl::before { content: ''; position: absolute; left: 8px; top: 0; bottom: 0; width: 1.5px; background: var(--color-border-secondary); }
+  .ev { position: relative; margin-bottom: 1rem; }
+  .ev::before { content: ''; position: absolute; left: -24px; top: 6px; width: 10px; height: 10px; border-radius: 50%; background: var(--color-background-primary); border: 2px solid #1D9E75; }
+  .ev.hi::before { background: #1D9E75; }
+  .ev.wa::before { border-color: #BA7517; }
+  .ev.wa .card { border-left-color: #BA7517; }
+  .ev.inf::before { border-color: #185FA5; }
+  .ev.inf .card { border-left-color: #185FA5; }
+  .ev-time { font-size: 12px; color: var(--color-text-secondary); margin-bottom: 3px; font-weight: 500; }
+  .card { background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-left: 2.5px solid #1D9E75; border-radius: var(--border-radius-md); padding: 10px 14px; }
+  .card h3 { margin: 0 0 4px; font-size: 14px; font-weight: 500; color: var(--color-text-primary); }
+  .card p { margin: 0; font-size: 13px; color: var(--color-text-secondary); line-height: 1.55; }
+  .badge { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 99px; margin-left: 6px; vertical-align: middle; }
+  .bg { background: #EAF3DE; color: #3B6D11; }
+  .ba { background: #FAEEDA; color: #854F0B; }
+  .bb { background: #E6F1FB; color: #185FA5; }
+  .br { background: #FCEBEB; color: #A32D2D; }
+  .tips { background: var(--color-background-info); border: 0.5px solid var(--color-border-info); border-radius: var(--border-radius-lg); padding: 12px 16px; margin-top: 1.2rem; }
+  .tips h4 { margin: 0 0 8px; font-size: 13px; font-weight: 500; color: var(--color-text-info); }
+  .tips ul { margin: 0; padding-left: 16px; font-size: 13px; color: var(--color-text-info); line-height: 1.65; }
+  .warn { background: var(--color-background-warning); border: 0.5px solid var(--color-border-warning); border-radius: var(--border-radius-lg); padding: 12px 16px; margin-top: 1rem; }
+  .warn h4 { margin: 0 0 8px; font-size: 13px; font-weight: 500; color: var(--color-text-warning); }
+  .warn ul { margin: 0; padding-left: 16px; font-size: 13px; color: var(--color-text-warning); line-height: 1.65; }
+  hr.div { border: none; border-top: 0.5px solid var(--color-border-tertiary); margin: 1.5rem 0; }
+  .shop-box { background: var(--color-background-secondary); border: 0.5px solid var(--color-border-secondary); border-radius: var(--border-radius-lg); padding: 14px 16px; margin-top: 10px; }
+  .shop-box h4 { margin: 0 0 10px; font-size: 13px; font-weight: 500; color: var(--color-text-primary); }
+  .shop-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 8px; }
+  .shop-item { background: var(--color-background-primary); border: 0.5px solid var(--color-border-tertiary); border-radius: var(--border-radius-md); padding: 8px 10px; font-size: 12px; color: var(--color-text-secondary); }
+  .shop-item strong { display: block; font-size: 13px; font-weight: 500; color: var(--color-text-primary); margin-bottom: 2px; }
+</style>
+
+<div class="wrap">
+
+<div style="background:var(--color-background-secondary);border-radius:var(--border-radius-lg);padding:12px 16px;margin-bottom:1.5rem;border:0.5px solid var(--color-border-tertiary);">
+  <p style="margin:0 0 4px;font-size:12px;color:var(--color-text-secondary);">✏️ 慢活版修訂重點</p>
+  <p style="margin:0;font-size:13px;color:var(--color-text-primary);">出發時間延後 → 接近中午抵達宜蘭吃午餐 → SUP結束後順路蘇澳全聯採買烤肉食材 → 第二天用完午餐直接回台北，輕鬆無壓力</p>
+</div>
+
+<div class="day-hd">
+  <h2>🚗 出發交通（5/30 清晨）</h2>
+  <p>週六出發，目標進入雪隧前不塞車的黃金窗口</p>
+</div>
+
+<div class="tl">
+  <div class="ev">
+    <div class="ev-time">07:00</div>
+    <div class="card">
+      <h3>🚗 A車：新店出發 → 板橋接人</h3>
+      <p>新店出發，走台65快速路往板橋，於遠東園區接人後立即上國道三號往南港系統轉國道五號，全程約30分鐘抵達國5入口。</p>
+    </div>
+  </div>
+  <div class="ev">
+    <div class="ev-time">07:00</div>
+    <div class="card">
+      <h3>🚗 B車：蘆洲出發 → 行天宮附近接人</h3>
+      <p>蘆洲出發，走忠孝橋接中山北路至行天宮附近接人，接著走建國高架→環東大道上國道五號。</p>
+    </div>
+  </div>
+  <div class="ev wa">
+    <div class="ev-time">07:30–07:45 進入國5</div>
+    <div class="card">
+      <h3>⚡ 雙車進入國道五號 <span class="badge br">關鍵時間點</span></h3>
+      <p>週六建議在7:30–8:00前進入雪山隧道，此時間點尚屬可接受範圍，車流不至於嚴重壅塞。若超過8:30後進入，塞車機率大幅上升，可能在隧道前等候1小時以上。</p>
+    </div>
+  </div>
+  <div class="ev">
+    <div class="ev-time">08:45–09:15（含塞車緩衝）</div>
+    <div class="card">
+      <h3>🏙️ 抵達宜蘭 → 雙車會合</h3>
+      <p>從宜蘭交流道附近（全家/7-11）會合，稍作休息上廁所，無需趕路。這裡離宜蘭市區只需10分鐘。</p>
+    </div>
+  </div>
+</div>
+
+<div class="day-hd">
+  <h2>📅 第一天：5/30（週六）— 慢午 × 海上冒險 × 烤肉夜</h2>
+  <p>不趕景點，吃頓好午餐，下午衝浪，晚上烤肉</p>
+</div>
+
+<div class="tl">
+  <div class="ev">
+    <div class="ev-time">09:15–11:30</div>
+    <div class="card">
+      <h3>☕ 宜蘭市區自由活動 <span class="badge bg">輕鬆閒逛</span></h3>
+      <p>抵達宜蘭後不趕行程，在火車站周邊喝杯咖啡或逛逛幾米公園（光復路1號，免費），讓大家自由活動、伸展筋骨。若有人想買宜蘭酒廠伴手禮也可順路進去逛。</p>
+    </div>
+  </div>
+  <div class="ev hi">
+    <div class="ev-time">11:30–12:30</div>
+    <div class="card">
+      <h3>🍜 阿娘給蒜味肉羹 <span class="badge bg">必吃午餐</span></h3>
+      <p>地址：宜蘭市泰山路239-1號。招牌蒜味肉羹，湯頭濃郁蒜香，宜蘭在地老店。假日人潮多，建議11:30開始用餐可避開尖峰時段，附近有停車場。</p>
+    </div>
+  </div>
+  <div class="ev">
+    <div class="ev-time">12:45–13:20</div>
+    <div class="card">
+      <h3>🚗 前往 SUP 集合地點</h3>
+      <p>路線：宜蘭市區 → 台9線 → 蘇澳 → 台2戊 → 江夏路 → 南寧路 → 內埤路 → 豆腐岬帆船訓練基地，行車約35–40分鐘。預留10分鐘停車與換裝，準時13:50抵達。</p>
+    </div>
+  </div>
+  <div class="ev hi">
+    <div class="ev-time">14:00–17:00</div>
+    <div class="card">
+      <h3>🏄 SUP 彩石沙灘秘境體驗 <span class="badge bb">已預訂</span></h3>
+      <p>集合：宜蘭縣豆腐岬帆船訓練基地，下午2點準時。由教練帶領前往南方澳彩石沙灘（Pirates Bay）秘境，2人一板，全程約2.5–3小時，含GoPro攝影記錄。預計17:00–17:30結束。</p>
+    </div>
+  </div>
+  <div class="ev hi">
+    <div class="ev-time">17:30–18:15</div>
+    <div class="card">
+      <h3>🛒 蘇澳全聯採買烤肉食材 <span class="badge ba">SUP後順路</span></h3>
+      <p>SUP結束後就近前往蘇澳全聯中山店（蘇澳鎮中山路一段157號），距豆腐岬開車約5分鐘，六個人分工採買效率高。預計採買時間30–40分鐘。</p>
+      <div class="shop-box" style="margin-top:10px;">
+        <h4>🛍️ 建議採買清單</h4>
+        <div class="shop-grid">
+          <div class="shop-item"><strong>肉類</strong>豬五花、雞翅、香腸、豬肋排</div>
+          <div class="shop-item"><strong>海鮮</strong>蝦子、蛤蜊、花枝（可在南方澳漁港買更新鮮）</div>
+          <div class="shop-item"><strong>蔬菜</strong>玉米、杏鮑菇、青椒、蔥</div>
+          <div class="shop-item"><strong>醬料</strong>烤肉醬、蒜頭、鹽、胡椒</div>
+          <div class="shop-item"><strong>飲料</strong>啤酒、飲料、水</div>
+          <div class="shop-item"><strong>耗材</strong>炭、引火材、錫箔紙、免洗碗盤筷、垃圾袋</div>
+        </div>
+      </div>
+      <p style="margin-top:8px;font-size:12px;color:var(--color-text-secondary);">💡 海鮮加購建議：若時間允許，SUP結束後可先繞到南方澳漁港（豆腐岬旁步行5分鐘，開車2分鐘），下午3–5點有漁民直售現撈漁獲，比超市更新鮮、更便宜，再去全聯補齊其他食材。</p>
+    </div>
+  </div>
+  <div class="ev">
+    <div class="ev-time">18:30–19:00</div>
+    <div class="card">
+      <h3>🏡 入住穗穗醒醒 Villa <span class="badge bg">16:00起可入住</span></h3>
+      <p>地址：冬山鄉三奇村三順路45巷16號。從蘇澳全聯前往民宿約25–30分鐘，抵達後放行李、沖澡換裝、整頓一下，然後開始生火烤肉。<br>⚠️ 入住：下午4:00起 ／ 退房：隔日中午12:00</p>
+    </div>
+  </div>
+  <div class="ev">
+    <div class="ev-time">19:00–21:30</div>
+    <div class="card">
+      <h3>🔥 Villa 庭院烤肉夜</h3>
+      <p>全員大烤肉！使用烤肉設施前請先與民宿確認（通常酌收清潔費），戶外烤肉開放至晚間10:00，注意降低音量勿擾鄰。海鮮、肉類、蔬菜輪番上陣，配上啤酒聊天，慢活精神就是這樣。</p>
+    </div>
+  </div>
+</div>
+
+<div class="tips">
+  <h4><i class="ti ti-swim" aria-hidden="true"></i> SUP 攜帶物品與注意事項</h4>
+  <ul>
+    <li>穿著長袖快乾防曬衣褲（下午海面陽光強，防曬必做好）</li>
+    <li>攜帶防水袋保護手機，自備GoPro歡迎帶</li>
+    <li>穿可下水的膠鞋或水鞋（現場可借用）</li>
+    <li>自備飲用水、小零食補充體力</li>
+    <li>擔心暈船者，出發前30分鐘服用暈船藥</li>
+    <li>救生衣、SUP板、槳現場全部提供，無需自備</li>
+    <li>若當天天候不佳，請事先與業者確認活動是否照常</li>
+    <li>活動結束身體可能有些疲憊，全聯採買完建議讓大家在車上休息</li>
+  </ul>
+</div>
+
+<hr class="div">
+
+<div class="day-hd">
+  <h2>📅 第二天：5/31（週日）— 慢早 × 輕鬆午餐 × 回台北</h2>
+  <p>不安排景點，好好睡一覺，吃完午餐就出發，避開高乘載管制</p>
+</div>
+
+<div class="tl">
+  <div class="ev">
+    <div class="ev-time">08:00–10:00</div>
+    <div class="card">
+      <h3>☀️ 悠閒早晨，民宿放鬆時光</h3>
+      <p>睡到自然醒，享用早餐（確認民宿是否提供），在Villa曬太陽、喝咖啡聊天。這就是慢活的精髓，不趕路、不趕行程。</p>
+    </div>
+  </div>
+  <div class="ev">
+    <div class="ev-time">10:00–11:30</div>
+    <div class="card">
+      <h3>🧳 整理行李 + 辦理退房</h3>
+      <p>整理個人物品，確認房間無遺留，辦理退房。⚠️ 退房時間最晚 12:00，請務必準時。</p>
+    </div>
+  </div>
+  <div class="ev hi">
+    <div class="ev-time">11:30–12:30</div>
+    <div class="card">
+      <h3>🍽️ 羅東市區午餐 <span class="badge bg">推薦選擇</span></h3>
+      <p>退房後前往羅東市區（車程約15分鐘）用午餐，是回台北前最後一頓宜蘭美食。推薦選擇：</p>
+      <div style="margin-top:8px;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;">
+        <div class="shop-item"><strong>北門蒜味肉羹（羅東）</strong>若沒吃過可補一次蒜香肉羹</div>
+        <div class="shop-item"><strong>羅東夜市周邊</strong>阿灶伯當歸羊肉湯、清燉羊肉</div>
+        <div class="shop-item"><strong>羅東正常鮮肉小籠包</strong>在地知名，週末建議早點去</div>
+      </div>
+    </div>
+  </div>
+  <div class="ev wa">
+    <div class="ev-time">12:30–13:00 出發 <span class="badge bg">避開高乘載</span></div>
+    <div class="card">
+      <h3>🚗 午餐後立即上國道五號回台北</h3>
+      <p>週日國道五號北上高乘載管制時間為 <strong style="font-weight:500;">15:00–20:00</strong>，12:30–13:00出發可完全避開，此時間回程車流量尚小，雪隧通行順暢，預計抵達台北約14:00–14:30。</p>
+    </div>
+  </div>
+</div>
+
+<div class="warn">
+  <h4><i class="ti ti-alert-triangle" aria-hidden="true"></i> 回程注意：週日高乘載管制</h4>
+  <ul>
+    <li>管制時間：每週日 15:00–20:00，蘇澳、羅東、宜蘭、頭城北上入口均實施</li>
+    <li>12:30–13:00 出發可完全避開管制，建議吃完午餐就出發</li>
+    <li>若出發時間延誤至14:30後，車流會開始增加，建議提前確認 1968 App 即時路況</li>
+    <li>兩台車各自注意車上人數是否符合高乘載規定（一般轎車3人以上）</li>
+  </ul>
+</div>
+
+</div>
